@@ -1,0 +1,83 @@
+ 
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.tarjeta-servicio {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  text-align: center;
+  background: var(--background, #fff);
+}
+
+.tarjeta-servicio img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+.tarjeta-titulo {
+  font-family:'Roboto', sans-serif;;
+  font-size: 1.5rem; 
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--primary, #030213);
+}
+
+.tarjeta-servicio h3 {
+  font-size: 2rem; 
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--primary, #030213);
+  font-family:  'Roboto', sans-serif;;
+}
+
+.tarjeta-servicio p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--muted-foreground, #000082);
+  margin-bottom: 2rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+.tarjeta-servicio .botones {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+.tarjeta-servicio .boton {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.tarjeta-servicio .boton-primario {
+  background: var(--primary, #030213);
+  color: var(--primary-foreground, #fff);
+}
+
+.tarjeta-servicio .boton-primario:hover {
+  opacity: 0.9;
+}
+
+.tarjeta-servicio .boton-secundario {
+  background: #fff;
+  color: var(--primary, #030213);
+  border: 1px solid #ddd;
+}
+
+.tarjeta-servicio .boton-secundario:hover {
+  background: #f8f8f8;
+}
+
